@@ -26,12 +26,17 @@
 
 ### 🛠️ Featured work
 
-| Project | What it is | Stack |
+[Explore all six projects and setup guides](https://ice-009.github.io/ice-009/)
+
+| Project | What you can do | Stack |
 |---|---|---|
-| ♟️ **[ChessCoach](https://chess-coach-psi-tawny.vercel.app)** · [code](https://github.com/ice-009/chess-coach) | Chess training PWA: Stockfish 19 in parallel WebAssembly workers, 372K master games / 15M positions in SQLite running fully offline, accounts + sync on Vercel and Upstash Redis | React · TypeScript · WASM · SQLite · Redis |
-| 🧭 **[SysDesign Atlas](https://sysdesign-atlas.vercel.app)** · [code](https://github.com/ice-009/sysdesign-atlas) | 130-topic systems curriculum, from hardware and queueing to distributed correctness, storage internals and AI infrastructure | Next.js · React · Prisma · PostgreSQL |
+| **[BhaavScope](https://ice-009.github.io/ice-009/bhaavscope/)** · [code](https://github.com/ice-009/tradex-public) | Screen NSE stocks and backtest futures strategies with fees and slippage. Formerly Tradex. | Next.js · TypeScript · SQLite |
+| **[Market Data Hub](https://ice-009.github.io/ice-009/market-data-hub/)** · [code](https://github.com/ice-009/market-data-hub) | Serve historical candles and live NSE quotes to several apps through one private API. | TypeScript · Node.js · SQLite |
+| **[SysDesign Atlas](https://sysdesign-atlas.vercel.app/)** · [code](https://github.com/ice-009/sysdesign-atlas) | Study distributed systems and AI infrastructure through worked examples and guided builds. | Next.js · React · Prisma |
+| **[DSA Revise](https://dsa-revision-neon.vercel.app/)** · [code](https://github.com/ice-009/dsa-revision) | Review coding patterns with FSRS flashcards, quizzes and shuffled code exercises. | React · JavaScript · PWA |
+| **[ChessCoach](https://chess-coach-psi-tawny.vercel.app/)** · [code](https://github.com/ice-009/chess-coach) | Analyse Chess.com games in Stockfish and turn mistakes into puzzles. | React · Stockfish · WebAssembly |
+| **[Kingside](https://ice-009.github.io/ice-009/kingside/)** · [code](https://github.com/ice-009/kingside) | Explore PGN parsing, bitboards and position hashing in a chess database under development. | Rust · TypeScript |
 | ₿ **[Caravan](https://github.com/caravan-bitcoin/caravan)** | Open-source multisig Bitcoin wallet. My PRs: transaction history ([#340](https://github.com/caravan-bitcoin/caravan/pull/340), [#352](https://github.com/caravan-bitcoin/caravan/pull/352)), spend-waste slider ([#311](https://github.com/caravan-bitcoin/caravan/pull/311)), dust classifier ([#319](https://github.com/caravan-bitcoin/caravan/pull/319)) | TypeScript · React · Redux |
-| 📚 **[DSA Revise](https://dsa-revision-neon.vercel.app)** · [code](https://github.com/ice-009/dsa-revision) | Offline-first PWA for daily DSA revision on iPad | JavaScript · Service Worker |
 
 ### 🧰 Tech stack
 
