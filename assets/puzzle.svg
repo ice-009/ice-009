@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 380" width="380" height="380" role="img">
+<title>White to move. White king f6, white queen g4, black king h8.</title>
+<defs>
+<pattern id="squares" x="35" y="17" width="80" height="80" patternUnits="userSpaceOnUse"><rect width="80" height="80" fill="#ffe7c8"/><path fill="#9473bb" d="M40 0h40v40H40zM0 40h40v40H0z"/></pattern>
+<path id="king" stroke="#1c1637" stroke-width="2" d="M18 4h4v4h4v4h-4v5h2l2-3h7v8l-5 7v3h3v4H9v-4h3v-3l-5-7v-8h7l2 3h2v-5h-4V8h4zM12 29h16M12 32h16"/>
+</defs>
+<rect width="380" height="380" rx="12" fill="#211c3d"/>
+<rect x="35" y="17" width="320" height="320" fill="url(#squares)"/>
+<g font-size="16" fill="#ffecd5" font-family="monospace" text-anchor="middle">
+<text x="17" y="43 83 123 163 203 243 283 323" style="writing-mode:horizontal-tb"><tspan x="17" y="43">8</tspan><tspan x="17" y="83">7</tspan><tspan x="17" y="123">6</tspan><tspan x="17" y="163">5</tspan><tspan x="17" y="203">4</tspan><tspan x="17" y="243">3</tspan><tspan x="17" y="283">2</tspan><tspan x="17" y="323">1</tspan></text>
+<text y="362" x="55">a</text><text y="362" x="95">b</text><text y="362" x="135">c</text><text y="362" x="175">d</text><text y="362" x="215">e</text><text y="362" x="255">f</text><text y="362" x="295">g</text><text y="362" x="335">h</text></g>
+<use href="#king" x="315" y="17" fill="#211c3d"/>
+<use href="#king" x="235" y="97" fill="#fff"/>
+<path transform="translate(275 177)" fill="white" stroke="#211c3d" stroke-width="2" d="M7 11l7 8 6-12 6 12 7-8-5 17v3h3v5H9v-5h3v-3zM12 28h16M12 31h16"/>
+<g fill="white" stroke="#211c3d" stroke-width="2"><circle cx="281" cy="187" r="3"/><circle cx="295" cy="183" r="3"/><circle cx="309" cy="187" r="3"/></g>
+</svg>
