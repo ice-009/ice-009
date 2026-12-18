@@ -16,6 +16,8 @@ After work, I like to replay the chess positions where I missed something. Thatâ
 
 <p align="center"><img src="assets/puzzle.svg" width="320" alt="White king on f6, white queen on g4, black king on h8. White to move."></p>
 
+[Play the position on my site â†’](https://armaanshukla.vercel.app/#mate)
+
 <details>
 <summary>Show the move</summary>
 
