@@ -5,11 +5,13 @@
   </picture>
 </a>
 
-### A call changes hands. The audio should keep going.
+### I build platforms for engineers and tools for AI agents.
 
-I’m Armaan, a software engineer at **Oracle Communications** in Bengaluru. I work on what happens in the split second when someone transfers a call. I also build tools for the engineers tracing those calls. One cut setup time from three hours to five minutes.
+I’m Armaan, a software engineer at **Oracle Communications** in Bengaluru. I built a platform that lets engineers share telecom devices, coordinate jobs and inspect the results. I also published two AI workflows for importing legacy configurations and reports.
 
-After work, I like to replay the chess positions where I missed something. That’s how I ended up building [ChessCoach](https://chess-coach-psi-tawny.vercel.app/).
+One problem I enjoy is deciding when software should stop and ask for help. A model can suggest how two devices connect. Python can verify that both IDs exist. If their roles are unclear, an engineer reviews the match before import.
+
+Outside Oracle, I built a [Claude gateway for BhaavScope](https://github.com/ice-009/BhaavScope/tree/main/src/server/ai) with 11 read-only tools and a limit of eight tool calls per answer. I also built [ChessCoach](https://chess-coach-psi-tawny.vercel.app/) to replay moves I missed.
 
 <details>
 <summary><strong>Your move ♞</strong> &nbsp; Can you find mate in one?</summary>
@@ -28,7 +30,7 @@ After work, I like to replay the chess positions where I missed something. That�
 
 ### On my desk
 
-**Backend** &nbsp; C++ · Python · Go · Node.js<br>
+**Backend** &nbsp; Python · FastAPI · C++ · Go · Node.js<br>
 **Web** &nbsp; TypeScript · React · Next.js · WebAssembly<br>
 **Data and infrastructure** &nbsp; PostgreSQL · Redis · Docker · Kubernetes
 

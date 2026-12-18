@@ -4,13 +4,47 @@
   "name": "Armaan Shukla",
   "alternateName": "ice-009",
   "url": "https://armaanshukla.vercel.app/",
-  "jobTitle": "Software Engineer",
-  "worksFor": {"@type":"Organization","name":"Oracle Communications"},
-  "alumniOf": {"@type":"CollegeOrUniversity","name":"National Institute of Technology Hamirpur"},
-  "sameAs": ["https://github.com/ice-009","https://www.linkedin.com/in/armaanshukla"],
-  "knowsAbout": ["Real-time communications","C++","Python","Go","Node.js","TypeScript","React","Next.js","WebAssembly","PostgreSQL","Redis","Docker","Kubernetes"],
+  "jobTitle": "Software Engineer I",
+  "worksFor": {
+    "@type": "Organization",
+    "name": "Oracle Communications"
+  },
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "National Institute of Technology Hamirpur"
+  },
+  "sameAs": [
+    "https://github.com/ice-009",
+    "https://www.linkedin.com/in/armaanshukla"
+  ],
+  "knowsAbout": [
+    "Platform engineering",
+    "Telecom infrastructure orchestration",
+    "AI-assisted data imports",
+    "AI agents",
+    "FastAPI",
+    "Real-time communications",
+    "C++",
+    "Python",
+    "Go",
+    "Node.js",
+    "TypeScript",
+    "React",
+    "Next.js",
+    "WebAssembly",
+    "PostgreSQL",
+    "Redis",
+    "Docker",
+    "Kubernetes"
+  ],
   "subjectOf": [
-    {"@type":"CollectionPage","url":"https://ice-009.github.io/ice-009/"},
-    {"@type":"DigitalDocument","url":"https://armaanshukla.vercel.app/Armaan_Shukla_Resume.pdf"}
+    {
+      "@type": "CollectionPage",
+      "url": "https://ice-009.github.io/ice-009/"
+    },
+    {
+      "@type": "DigitalDocument",
+      "url": "https://armaanshukla.vercel.app/Armaan_Shukla_Resume.pdf"
+    }
   ]
 }

@@ -31,7 +31,10 @@
 <header><small>01 / Research</small>
 <h1>BhaavScope</h1><p>Self-hosted NSE research terminal for Indian stocks and futures. Screen stocks, inspect charts and compare backtests with NIFTY after trading costs.</p>
 <div class="actions"><a href="https://github.com/ice-009/BhaavScope#getting-started">Run with Docker ↗</a><a href="https://github.com/ice-009/BhaavScope">Source on GitHub ↗</a></div></header>
-<article><h2>Compare a breakout rule with NIFTY</h2><p>Open the screener and choose a setup. Inspect individual signals on the chart, then run the same rules across a portfolio. The backtest separates in-sample and out-of-sample performance and includes Indian futures fees and slippage.</p><p>BhaavScope was previously called Tradex. Docker Compose starts the terminal and its data service together. Orders stay with your broker. Historical results cannot predict future performance.</p>
+<article><h2>How does the research assistant work?</h2>
+<p>I built a Claude gateway that gives the research agent 11 read-only tools. It checks the user’s daily token budget between steps and allows up to eight tool calls per answer. The browser shows the sources used. If the AI service is unavailable, the charts and market data remain accessible.</p>
+<p><a href="https://github.com/ice-009/BhaavScope/blob/main/src/server/ai/chat.ts">Read the tool loop</a> · <a href="https://github.com/ice-009/BhaavScope/blob/main/src/server/ai/chatTools.ts">Explore the tools</a></p>
+<h2>Compare a breakout rule with NIFTY</h2><p>Open the screener and choose a setup. Inspect individual signals on the chart, then run the same rules across a portfolio. The backtest separates in-sample and out-of-sample performance and includes Indian futures fees and slippage.</p><p>BhaavScope was previously called Tradex. Docker Compose starts the terminal and its data service together. Orders stay with your broker. Historical results cannot predict future performance.</p>
 <h3>Related project</h3><a href="../market-data-hub/">Market Data Hub · Self-Hosted NSE Market Data API →</a></article>
 <footer><a href="https://ice-009.github.io/ice-009/">All projects</a><a href="https://armaanshukla.vercel.app">Portfolio ↗</a></footer>
 </main></body></html>
