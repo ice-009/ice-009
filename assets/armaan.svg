@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title">
+  <title id="title">Armaan Shukla — Backend and real-time systems</title>
+  <defs>
+    <pattern id="board" width="52" height="52" patternUnits="userSpaceOnUse">
+      <path fill="#1d3342" d="M0 0h26v26H0zM26 26h26v26H26z"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop stop-color="#101923"/>
+      <stop offset="1" stop-color="#101923" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1200" height="310" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="310" fill="#101923"/>
+    <path fill="url(#board)" d="M620 0h580v310H620z"/>
+    <path fill="url(#fade)" d="M610 0h540v310H610z"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="64" y="77" font-size="23" font-weight="bold" fill="#79edbb" letter-spacing="4">SOFTWARE ENGINEER</text>
+      <text x="59" y="178" font-size="92" font-weight="bold" fill="#f8f7f2" letter-spacing="-4">Armaan Shukla</text>
+      <text x="64" y="244" font-size="36" fill="#d1dbe6">Backend &amp; real-time systems</text>
+    </g>
+    <g fill="#79edbb" stroke="#79edbb" stroke-width="3">
+      <path d="M722 212v64m37-110v88m74-118v91m37-133v80"/>
+      <path d="M715 228h14v30h-14zM752 187h14v41h-14zM826 158h14v49h-14zM863 119h14v36h-14z"/>
+    </g>
+    <g stroke="#ff9c7c" stroke-width="3" fill="#ff9c7c">
+      <path d="M796 163v70m111-125v79"/>
+      <path d="M789 181h14v27h-14zM900 129h14v37h-14z"/>
+    </g>
+    <g transform="translate(940 41)">
+      <path fill="#dad5ff" d="M58 6l28 22C149 38 170 88 170 180H44c1-29 15-48 46-70l-5-14-42 34-31-20 5-22 42-47z"/>
+      <path fill="#101923" d="M92 45q48 12 57 98-17-65-57-98"/>
+      <circle cx="69" cy="64" r="6" fill="#101923"/>
+      <rect x="30" y="190" width="153" height="18" rx="4" fill="#dad5ff"/>
+    </g>
+  </g>
+</svg>
